@@ -1,0 +1,183 @@
+{
+  "meta": {
+    "generatedAt": "2026-08-28T07:26:04.188Z",
+    "rangeLabel": "all",
+    "agents": [
+      "claude"
+    ],
+    "projectFilter": "all",
+    "totals": {
+      "sessions": 1,
+      "durationMs": 492891,
+      "turns": 15,
+      "files": 1,
+      "netLines": 0,
+      "toolCallsTotal": 13,
+      "toolSuccessRate": 76.9,
+      "totalCostUSD": 1.7046696,
+      "cacheReadCostUSD": 0.4003386,
+      "pricedSessions": 1
+    },
+    "unpricedModels": [],
+    "coverage": [
+      {
+        "agentName": "claude",
+        "total": 1,
+        "priced": 1,
+        "withLog": 1
+      }
+    ],
+    "periodStart": "2026-08-28T07:17:48.854Z",
+    "periodEnd": "2026-08-28T07:26:01.745Z"
+  },
+  "sessions": [
+    {
+      "sessionId": "78f38639-13d9-4a92-ba1e-1923a2798b4b",
+      "agentName": "claude",
+      "provider": "ai-run-sso",
+      "title": "TASK: Initialize git (if not already done) and push this repository to the following remote: https://github.com/ayushsahu7447/Aperture-EnterpriseChangeImpactAnalyzer.git Steps to perform: 1. First, verify a .gitignore file exists at the repo root and contains at minimum these lines. If any are missing, add them (do not remove any existing entries): .env venv/ __pycache__/ *.pyc .DS_Store *.egg-info/ build/ dist/ 2. Run `git status` and show me the full output BEFORE staging anything. Specifically check whether .env appears in the list of tracked or untracked files that would be committed. If .env would be committed, STOP immediately and tell me — do not proceed further. 3. If .env is safely ignored, initialize git if not already initialized: git init 4. Stage all files: git add . 5. Show me the full list of files that `git status` reports as staged, before committing, so I can review it. 6. Commit with this message: git commit -m \"Initial commit: Aperture - Enterprise Change Impact Analyzer\" 7. Add the remote: git remote add origin https://github.com/ayushsahu7447/Aperture-EnterpriseChangeImpactAnalyzer.git 8. Rename the branch to main if it isn't already: git branch -M main 9. Push: git push -u origin main If the push fails due to authentication, STOP and tell me the exact error — do not attempt to embed credentials or tokens in the remote URL. After every step, report back what happened before moving to the next step.",
+      "project": "/Users/ayush_sahu/Documents/Aperture",
+      "branch": "HEAD",
+      "startTime": 1787901468854,
+      "durationMs": 492891,
+      "turns": 15,
+      "fileOps": 1,
+      "linesAdded": 0,
+      "linesRemoved": 0,
+      "linesModified": 0,
+      "netLines": 0,
+      "filesChanged": 0,
+      "filesWritten": 0,
+      "filesEdited": 0,
+      "toolCallsTotal": 13,
+      "toolCallsSuccess": 10,
+      "toolCallsFailure": 3,
+      "models": [
+        "claude-sonnet-4-6"
+      ],
+      "languages": [],
+      "tools": [
+        {
+          "toolName": "Bash",
+          "totalCalls": 12,
+          "successCount": 9,
+          "failureCount": 3,
+          "successRate": 75
+        },
+        {
+          "toolName": "Read",
+          "totalCalls": 1,
+          "successCount": 1,
+          "failureCount": 0,
+          "successRate": 100
+        }
+      ],
+      "tokens": {
+        "input": 23,
+        "output": 2926,
+        "cacheRead": 1334462,
+        "cacheCreation": 210062,
+        "cacheCreation1h": 210062,
+        "total": 1547473
+      },
+      "costUSD": 1.7046696,
+      "cacheReadCostUSD": 0.4003386,
+      "perModelCost": [
+        {
+          "model": "claude-sonnet-4-6",
+          "tokens": {
+            "input": 23,
+            "output": 2926,
+            "cacheRead": 1334462,
+            "cacheCreation": 210062,
+            "cacheCreation1h": 210062,
+            "total": 1547473
+          },
+          "costUSD": 1.7046696,
+          "unpriced": false
+        }
+      ],
+      "costSeries": [
+        {
+          "t": 1787901531816,
+          "cost": 0.601533,
+          "tokens": 99879
+        },
+        {
+          "t": 1787901535512,
+          "cost": 1.2063,
+          "tokens": 200452
+        },
+        {
+          "t": 1787901543544,
+          "cost": 1.2524652,
+          "tokens": 301942
+        },
+        {
+          "t": 1787901548538,
+          "cost": 1.2932604,
+          "tokens": 403732
+        },
+        {
+          "t": 1787901738547,
+          "cost": 1.3311606,
+          "tokens": 505739
+        },
+        {
+          "t": 1787901744044,
+          "cost": 1.364787,
+          "tokens": 607969
+        },
+        {
+          "t": 1787901747834,
+          "cost": 1.3991439,
+          "tokens": 710468
+        },
+        {
+          "t": 1787901753757,
+          "cost": 1.4323584,
+          "tokens": 813080
+        },
+        {
+          "t": 1787901757677,
+          "cost": 1.4703072,
+          "tokens": 916668
+        },
+        {
+          "t": 1787901787892,
+          "cost": 1.5029607,
+          "tokens": 1020363
+        },
+        {
+          "t": 1787901794586,
+          "cost": 1.5549969,
+          "tokens": 1125212
+        },
+        {
+          "t": 1787901802816,
+          "cost": 1.5958266,
+          "tokens": 1230274
+        },
+        {
+          "t": 1787901812354,
+          "cost": 1.6332183,
+          "tokens": 1335754
+        },
+        {
+          "t": 1787901876803,
+          "cost": 1.6678074,
+          "tokens": 1441452
+        },
+        {
+          "t": 1787901883780,
+          "cost": 1.7046696,
+          "tokens": 1547473
+        }
+      ],
+      "skillInvocations": [],
+      "agentInvocations": [],
+      "commandInvocations": [],
+      "sessionSource": "Pure chat"
+    }
+  ]
+}
