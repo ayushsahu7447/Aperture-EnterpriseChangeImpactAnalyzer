@@ -1,0 +1,167 @@
+{
+  "meta": {
+    "generatedAt": "2026-08-27T07:42:12.273Z",
+    "rangeLabel": "all",
+    "agents": [
+      "claude"
+    ],
+    "projectFilter": "all",
+    "totals": {
+      "sessions": 1,
+      "durationMs": 142824,
+      "turns": 10,
+      "files": 1,
+      "netLines": 12,
+      "toolCallsTotal": 10,
+      "toolSuccessRate": 100,
+      "totalCostUSD": 0.8182151999999999,
+      "cacheReadCostUSD": 0.2690472,
+      "pricedSessions": 1
+    },
+    "unpricedModels": [],
+    "coverage": [
+      {
+        "agentName": "claude",
+        "total": 1,
+        "priced": 1,
+        "withLog": 1
+      }
+    ],
+    "periodStart": "2026-08-27T07:39:46.980Z",
+    "periodEnd": "2026-08-27T07:42:09.804Z"
+  },
+  "sessions": [
+    {
+      "sessionId": "03650e82-ba83-4afa-ab8f-4d6f5b85e685",
+      "agentName": "claude",
+      "provider": "ai-run-sso",
+      "title": "2026-08-27 13:08:32.039 Please replace `use_container_width` with `width`. `use_container_width` will be removed after 2025-12-31. For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`. Warning: there are non-text parts in the response: ['function_call'], returning concatenated text result from text parts. Check the full candidates.content.parts accessor to get the full model response. Future exception was never retrieved future: asyncpg.exceptions.ConnectionDoesNotExistError: connection was closed in the middle of operation 2026-08-27 13:08:42.875 Please replace `use_container_width` with `width`. `use_container_width` will be removed after 2025-12-31. For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.",
+      "project": "/Users/ayush_sahu/Documents/Aperture",
+      "branch": "HEAD",
+      "startTime": 1787816386980,
+      "durationMs": 142824,
+      "turns": 10,
+      "fileOps": 1,
+      "linesAdded": 20,
+      "linesRemoved": 8,
+      "linesModified": 0,
+      "netLines": 12,
+      "filesChanged": 1,
+      "filesWritten": 0,
+      "filesEdited": 1,
+      "toolCallsTotal": 10,
+      "toolCallsSuccess": 10,
+      "toolCallsFailure": 0,
+      "models": [
+        "claude-sonnet-4-6"
+      ],
+      "languages": [
+        "python"
+      ],
+      "tools": [
+        {
+          "toolName": "Read",
+          "totalCalls": 4,
+          "successCount": 4,
+          "failureCount": 0,
+          "successRate": 100
+        },
+        {
+          "toolName": "Bash",
+          "totalCalls": 3,
+          "successCount": 3,
+          "failureCount": 0,
+          "successRate": 100
+        },
+        {
+          "toolName": "Edit",
+          "totalCalls": 3,
+          "successCount": 3,
+          "failureCount": 0,
+          "successRate": 100
+        }
+      ],
+      "tokens": {
+        "input": 14,
+        "output": 1816,
+        "cacheRead": 896824,
+        "cacheCreation": 86981,
+        "cacheCreation1h": 86981,
+        "total": 985635
+      },
+      "costUSD": 0.8182151999999999,
+      "cacheReadCostUSD": 0.2690472,
+      "perModelCost": [
+        {
+          "model": "claude-sonnet-4-6",
+          "tokens": {
+            "input": 14,
+            "output": 1816,
+            "cacheRead": 896824,
+            "cacheCreation": 86981,
+            "cacheCreation1h": 86981,
+            "total": 985635
+          },
+          "costUSD": 0.8182151999999999,
+          "unpriced": false
+        }
+      ],
+      "costSeries": [
+        {
+          "t": 1787816392887,
+          "cost": 0.45195,
+          "tokens": 75064
+        },
+        {
+          "t": 1787816396739,
+          "cost": 0.5104008,
+          "tokens": 174561
+        },
+        {
+          "t": 1787816400593,
+          "cost": 0.5730486,
+          "tokens": 274816
+        },
+        {
+          "t": 1787816451307,
+          "cost": 0.6071022,
+          "tokens": 375320
+        },
+        {
+          "t": 1787816455479,
+          "cost": 0.6394032,
+          "tokens": 475947
+        },
+        {
+          "t": 1787816496831,
+          "cost": 0.6741804,
+          "tokens": 577081
+        },
+        {
+          "t": 1787816502183,
+          "cost": 0.7091844,
+          "tokens": 678478
+        },
+        {
+          "t": 1787816509280,
+          "cost": 0.7500753,
+          "tokens": 780704
+        },
+        {
+          "t": 1787816512161,
+          "cost": 0.7853109,
+          "tokens": 883104
+        },
+        {
+          "t": 1787816516377,
+          "cost": 0.8182152,
+          "tokens": 985635
+        }
+      ],
+      "skillInvocations": [],
+      "agentInvocations": [],
+      "commandInvocations": [],
+      "sessionSource": "Pure chat"
+    }
+  ]
+}

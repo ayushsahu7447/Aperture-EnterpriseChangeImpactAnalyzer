@@ -1,0 +1,137 @@
+{
+  "meta": {
+    "generatedAt": "2026-08-27T07:46:35.716Z",
+    "rangeLabel": "all",
+    "agents": [
+      "claude"
+    ],
+    "projectFilter": "all",
+    "totals": {
+      "sessions": 1,
+      "durationMs": 90263,
+      "turns": 4,
+      "files": 1,
+      "netLines": 5,
+      "toolCallsTotal": 3,
+      "toolSuccessRate": 100,
+      "totalCostUSD": 0.1557549,
+      "cacheReadCostUSD": 0.1179789,
+      "pricedSessions": 1
+    },
+    "unpricedModels": [],
+    "coverage": [
+      {
+        "agentName": "claude",
+        "total": 1,
+        "priced": 1,
+        "withLog": 1
+      }
+    ],
+    "periodStart": "2026-08-27T07:45:02.968Z",
+    "periodEnd": "2026-08-27T07:46:33.231Z"
+  },
+  "sessions": [
+    {
+      "sessionId": "39e0f706-f94b-4c57-9084-28e05c698332",
+      "agentName": "claude",
+      "provider": "ai-run-sso",
+      "title": "TASK: In aperture/ui/app.py, ADD these four lines IMMEDIATELY AFTER the opening docstring (the triple-quoted block at the top), and BEFORE the line `import os`. Do not move or change any existing lines — only INSERT these four new lines at that exact position: import sys as _sys import pathlib as _pathlib _sys.path.insert(0, str(_pathlib.Path(__file__).resolve().parents[2])) # ^^^ makes 'aperture' package findable regardless of launch directory Make no other changes. Confirm the insertion was made and the new line count of app.py.",
+      "project": "/Users/ayush_sahu/Documents/Aperture",
+      "branch": "HEAD",
+      "startTime": 1787816702968,
+      "durationMs": 90263,
+      "turns": 4,
+      "fileOps": 1,
+      "linesAdded": 5,
+      "linesRemoved": 0,
+      "linesModified": 0,
+      "netLines": 5,
+      "filesChanged": 1,
+      "filesWritten": 0,
+      "filesEdited": 1,
+      "toolCallsTotal": 3,
+      "toolCallsSuccess": 3,
+      "toolCallsFailure": 0,
+      "models": [
+        "claude-sonnet-4-6"
+      ],
+      "languages": [
+        "python"
+      ],
+      "tools": [
+        {
+          "toolName": "Read",
+          "totalCalls": 1,
+          "successCount": 1,
+          "failureCount": 0,
+          "successRate": 100
+        },
+        {
+          "toolName": "Edit",
+          "totalCalls": 1,
+          "successCount": 1,
+          "failureCount": 0,
+          "successRate": 100
+        },
+        {
+          "toolName": "Bash",
+          "totalCalls": 1,
+          "successCount": 1,
+          "failureCount": 0,
+          "successRate": 100
+        }
+      ],
+      "tokens": {
+        "input": 6,
+        "output": 472,
+        "cacheRead": 393263,
+        "cacheCreation": 5113,
+        "cacheCreation1h": 5113,
+        "total": 398854
+      },
+      "costUSD": 0.1557549,
+      "cacheReadCostUSD": 0.1179789,
+      "perModelCost": [
+        {
+          "model": "claude-sonnet-4-6",
+          "tokens": {
+            "input": 6,
+            "output": 472,
+            "cacheRead": 393263,
+            "cacheCreation": 5113,
+            "cacheCreation1h": 5113,
+            "total": 398854
+          },
+          "costUSD": 0.1557549,
+          "unpriced": false
+        }
+      ],
+      "costSeries": [
+        {
+          "t": 1787816716246,
+          "cost": 0.0564018,
+          "tokens": 99302
+        },
+        {
+          "t": 1787816720923,
+          "cost": 0.0914373,
+          "tokens": 199020
+        },
+        {
+          "t": 1787816727883,
+          "cost": 0.124338,
+          "tokens": 298892
+        },
+        {
+          "t": 1787816731397,
+          "cost": 0.1557549,
+          "tokens": 398854
+        }
+      ],
+      "skillInvocations": [],
+      "agentInvocations": [],
+      "commandInvocations": [],
+      "sessionSource": "Pure chat"
+    }
+  ]
+}

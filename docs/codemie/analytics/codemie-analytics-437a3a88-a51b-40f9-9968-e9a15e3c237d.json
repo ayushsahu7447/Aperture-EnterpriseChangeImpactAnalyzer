@@ -1,0 +1,137 @@
+{
+  "meta": {
+    "generatedAt": "2026-08-27T06:16:58.707Z",
+    "rangeLabel": "all",
+    "agents": [
+      "claude"
+    ],
+    "projectFilter": "all",
+    "totals": {
+      "sessions": 1,
+      "durationMs": 35955,
+      "turns": 4,
+      "files": 1,
+      "netLines": 0,
+      "toolCallsTotal": 3,
+      "toolSuccessRate": 100,
+      "totalCostUSD": 0.5756757,
+      "cacheReadCostUSD": 0.0880167,
+      "pricedSessions": 1
+    },
+    "unpricedModels": [],
+    "coverage": [
+      {
+        "agentName": "claude",
+        "total": 1,
+        "priced": 1,
+        "withLog": 1
+      }
+    ],
+    "periodStart": "2026-08-27T06:16:22.315Z",
+    "periodEnd": "2026-08-27T06:16:58.270Z"
+  },
+  "sessions": [
+    {
+      "sessionId": "437a3a88-a51b-40f9-9968-e9a15e3c237d",
+      "agentName": "claude",
+      "provider": "ai-run-sso",
+      "title": "TASK: In aperture/connectors/servicenow_connector.py, find this line inside get_ci_live_status(): \"business_criticality\": result.get(\"business_criticality\"), Replace it with: \"business_criticality\": result.get(\"u_business_criticality\") or result.get(\"business_criticality\"), Make no other changes. Reply confirming the single line was updated, and explicitly list any other deviations you notice, if any.",
+      "project": "/Users/ayush_sahu/Documents/Aperture",
+      "branch": "HEAD",
+      "startTime": 1787811382315,
+      "durationMs": 35955,
+      "turns": 4,
+      "fileOps": 1,
+      "linesAdded": 1,
+      "linesRemoved": 1,
+      "linesModified": 0,
+      "netLines": 0,
+      "filesChanged": 1,
+      "filesWritten": 0,
+      "filesEdited": 1,
+      "toolCallsTotal": 3,
+      "toolCallsSuccess": 3,
+      "toolCallsFailure": 0,
+      "models": [
+        "claude-sonnet-4-6"
+      ],
+      "languages": [
+        "python"
+      ],
+      "tools": [
+        {
+          "toolName": "Bash",
+          "totalCalls": 1,
+          "successCount": 1,
+          "failureCount": 0,
+          "successRate": 100
+        },
+        {
+          "toolName": "Read",
+          "totalCalls": 1,
+          "successCount": 1,
+          "failureCount": 0,
+          "successRate": 100
+        },
+        {
+          "toolName": "Edit",
+          "totalCalls": 1,
+          "successCount": 1,
+          "failureCount": 0,
+          "successRate": 100
+        }
+      ],
+      "tokens": {
+        "input": 6,
+        "output": 455,
+        "cacheRead": 293389,
+        "cacheCreation": 80136,
+        "cacheCreation1h": 80136,
+        "total": 373986
+      },
+      "costUSD": 0.5756757,
+      "cacheReadCostUSD": 0.0880167,
+      "perModelCost": [
+        {
+          "model": "claude-sonnet-4-6",
+          "tokens": {
+            "input": 6,
+            "output": 455,
+            "cacheRead": 293389,
+            "cacheCreation": 80136,
+            "cacheCreation1h": 80136,
+            "total": 373986
+          },
+          "costUSD": 0.5756757,
+          "unpriced": false
+        }
+      ],
+      "costSeries": [
+        {
+          "t": 1787811387937,
+          "cost": 0.452667,
+          "tokens": 75254
+        },
+        {
+          "t": 1787811390960,
+          "cost": 0.5081928,
+          "tokens": 174394
+        },
+        {
+          "t": 1787811393772,
+          "cost": 0.5435613,
+          "tokens": 274123
+        },
+        {
+          "t": 1787811401006,
+          "cost": 0.5756757,
+          "tokens": 373986
+        }
+      ],
+      "skillInvocations": [],
+      "agentInvocations": [],
+      "commandInvocations": [],
+      "sessionSource": "Pure chat"
+    }
+  ]
+}

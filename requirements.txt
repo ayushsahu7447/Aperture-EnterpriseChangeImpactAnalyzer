@@ -1,0 +1,12 @@
+
+fastapi
+uvicorn
+asyncpg
+psycopg2-binary
+httpx
+python-dotenv
+pydantic
+google-genai
+streamlit
+pyvis
+networkx
